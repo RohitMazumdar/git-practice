@@ -2,3 +2,4 @@ Hello git on EC2
 Second Commit
 Third Commit
 Line from master branch
+Line from feature1 branch
